@@ -4,52 +4,41 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9eb1ff02-b115-4da3-a918-35e5c11f10d2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/utils/CsvUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/utils/ScreenshotUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/testdata/products.csv" afterDir="false" />
+    <list default="true" id="69f7fafd-17d5-4842-adef-0da0cb94abcf" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/csv-editor.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/driver/DriverFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/driver/DriverFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pages/FlipkartPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pages/FlipkartPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/ReusableMethods.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/ReusableUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/hooks/Hooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/hooks/Hooks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/runner/TestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/runner/TestRunner.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/stepdefinition/FlipkartSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefinition/FlipkartSteps.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/resources/feature/flipkart.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/feature/flipkart.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/testdata/products.csv" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/testdata/products.csv" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 1
-}</component>
-  <component name="ProjectId" id="3DkZMUHWGqU3opwfwMUL3kiPf27" />
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="3GcSccA1SMxVMqmhXT4FFuU5bPB" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Cucumber Java.Feature: flipkart.executor": "Run",
-    "JUnit.TestRunner.executor": "Run",
-    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true"
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/velmu/IdeaProjects/FlipkartAutomationFramework"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -61,11 +50,11 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="9eb1ff02-b115-4da3-a918-35e5c11f10d2" name="Changes" comment="" />
-      <created>1778827982701</created>
+      <changelist id="69f7fafd-17d5-4842-adef-0da0cb94abcf" name="Changes" comment="" />
+      <created>1784269445493</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1778827982701</updated>
+      <updated>1784269445493</updated>
     </task>
     <servers />
   </component>

@@ -4,6 +4,7 @@ import driver.DriverFactory;
 import io.cucumber.java.PendingException;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
+import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import org.openqa.selenium.WebDriver;
 import pages.FlipkartPage;
@@ -61,6 +62,16 @@ public class FlipkartSteps {
     public void userEnterTheCustomerDetails() throws InterruptedException, IOException {
         page.clickPlaceOrder();
         page.enteruserDetails();
+    }
+
+    @When("user click login button")
+    public void userClickLoginButton() {
+
+    }
+
+    @Then("user enter the details")
+    public void userEnterTheDetails() {
+
     }
 }
 

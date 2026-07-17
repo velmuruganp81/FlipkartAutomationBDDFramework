@@ -20,3 +20,10 @@ Feature: Flipkart Cart Validation
       |   8    |
       |   9    |
       |   10   |
+
+    @SC1
+    Scenario: login functionality validation
+
+      Given user navigate flipkart home page
+      When user click login button
+      Then user enter the details
