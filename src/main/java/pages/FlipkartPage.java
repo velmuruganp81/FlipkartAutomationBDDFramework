@@ -138,9 +138,10 @@ public class FlipkartPage extends ReusableUtils {
         WebElement phoneNumber = driver.findElement(userDetais);
         waitForVisible(phoneNumber);
         phoneNumber.click();
-        phoneNumber.sendKeys("7908119937");
+        phoneNumber.sendKeys("9841452551");
         waitForClickable(continueBtn);
         jsClick(continueBtn);
+        System.out.println("vel murugan");
 
     }
     //    public void clickVariant() throws InterruptedException, IOException {
@@ -159,5 +160,7 @@ public class FlipkartPage extends ReusableUtils {
 //        System.out.println("Samsung Phone Price : " + price);
 //        // Thread.sleep(3000);
 //    }
+
+
 
 }
